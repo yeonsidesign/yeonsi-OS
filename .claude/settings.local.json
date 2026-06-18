@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp *)",
+      "PowerShell(claude mcp add --transport http manyfast https://api.manyfast.io/mcp)",
+      "PowerShell(Get-Content \"$env:APPDATA\\\\Claude\\\\claude_desktop_config.json\" -ErrorAction SilentlyContinue; Get-Content \"$env:USERPROFILE\\\\.claude\\\\settings.json\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Invoke-WebRequest -Uri \"https://api.manyfast.io/mcp\" -Method GET -TimeoutSec 10 -ErrorAction SilentlyContinue)",
+      "mcp__mcp-registry__list_connectors",
+      "PowerShell($headers = @{ \"Authorization\" = \"Bearer mf_sk_1e5ab89a720a87ddff1fa839071d16555ec11999b0630b7f\" }; try { $r = Invoke-WebRequest -Uri \"https://api.manyfast.io/mcp\" -Headers $headers -Method Get -TimeoutSec 10; \"Status: $\\($r.StatusCode\\)\" } catch { \"Error: $\\($_.Exception.Message\\)\" })",
+      "PowerShell(claude mcp list 2>&1)",
+      "PowerShell($n=\\(Get-Command node -ErrorAction SilentlyContinue\\); if\\($n\\){node -v}else{\"no node\"}; $px=\\(Get-Command npx -ErrorAction SilentlyContinue\\); if\\($px\\){\"npx ok\"}else{\"no npx\"})",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.name=\"yeonsi\" -c user.email=\"guswl851@gmail.com\" commit -m \"yeonsiOS: 윈도우98 감성 가상 OS \\(차두리/타자/바디바디/소리바바/사진폴더\\)\")"
+    ]
+  }
+}
